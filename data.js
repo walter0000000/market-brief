@@ -1,5 +1,5 @@
 window.MARKET_DATA={
-updatedAt:"2026-11-28 JST (Nov 27 cash close; ownership filings not refreshed)",
+updatedAt:"2026-11-30 JST (Nov 27 cash close; ownership watch updated from secondary sources)",
 calendar:[
 {"time":"11/27","ja":"11月27日の日経平均58,711.11円、半導体株主導で続伸","en":"Nov 27 Nikkei rises to 58,711.11, led by chip stocks","metaJa":"二次情報｜株探11月27日16:38、InstrSignal同日19:36","metaEn":"Secondary | Kabutan Nov 27 16:38 and InstrSignal 19:36","url":"https://www.instrsignal.com/market-2026-11-27/"},
 {"time":"11/26","ja":"11月26日の日経平均57,499.16円、反発も騰落は拮抗","en":"Nov 26 Nikkei rebounds to 57,499.16; market breadth mixed","metaJa":"二次情報｜株探 11月26日15:32、松井証券掲載市況と終値照合","metaEn":"Secondary | Kabutan Nov 26 15:32; close cross-checked with Matsui market report","url":"https://s.minkabu.jp/news/4672699"},
@@ -85,6 +85,8 @@ earnings:[
 {titleJa:"JPX：決算発表予定日",titleEn:"JPX: earnings announcement calendar",descJa:"11月9日以降の予定は公式一覧で確認。未確認の個別決算を掲載しない。",descEn:"Check the official schedule for Nov 9 onward; no unverified company earnings are asserted.",metaJa:"一次情報｜JPX",metaEn:"Primary | JPX",url:"https://www.jpx.co.jp/listing/event-schedules/financial-announcement/"}
 ],
 governance:[
+{"titleJa":"11/27時点：直近7日間の新規5%超保有18件","titleEn":"Nov 27: 18 new above-5% holdings over seven days","descJa":"Tokyo Briefの集計。全件がアクティビスト案件ではなく、個別の保有目的・共同保有者・重要提案行為はEDINET原本で要確認。","descEn":"Tokyo Brief compilation; not all cases involve activists. Verify purpose, joint holders and material proposals in original EDINET filings.","metaJa":"二次情報｜11/27時点・原本未照合","metaEn":"Secondary | as of Nov 27; originals not checked","url":"https://tokyobrief.com/jp/tools/activist-stakes"},
+{"titleJa":"Oasis × カルビー：8.18%（11/18提出）","titleEn":"Oasis × Calbee: 8.18% (Nov 18 filing)","descJa":"7.12%から1.06ポイント増加。上場廃止関連事項や資本政策への提案が報じられた。取引成立を意味しない。","descEn":"Up 1.06 percentage points from 7.12%. Proposals concerning delisting and capital policy were reported; this does not imply an agreed transaction.","metaJa":"二次情報｜Tokyo Brief・UFOcatch照合、EDINET原本未照合","metaEn":"Secondary | Tokyo Brief and UFOcatch; original not checked","url":"https://ufocatch.com/large-shareholding/holding/E31883/2229"},
 {titleJa:"11/12 EDINET大量保有提出：53件（一覧）",titleEn:"Nov 12: 53 large-shareholding submissions listed",descJa:"機関ウォッチの11月12日提出一覧。個別案件はEDINET原本で保有目的・共同保有者・提出日時を確認する。",descEn:"Secondary listing of 53 Nov 12 filings. Verify original EDINET documents before drawing issuer-specific conclusions.",metaJa:"二次情報｜機関ウォッチ 11/12",metaEn:"Secondary | Kikan Watch Nov 12",url:"https://kikan.watch/large-holdings/"},
 {titleJa:"11/10 カナメ・キャピタル × バリューコマース 14.01%",titleEn:"Nov 10 Kaname × ValueCommerce 14.01%",descJa:"変更報告書の保有目的・共同保有・重要提案行為等を確認。",descEn:"Review filing purpose, joint holdings and material proposals.",metaJa:"M&A Online｜11/10",metaEn:"M&A Online | Nov 10",url:"https://maonline.jp/kabuhoyu"},
 {titleJa:"11/10 シティインデックス関連 × セントラル・リート 5.11%",titleEn:"Nov 10 City Index-related × Central REIT 5.11%",descJa:"新規大量保有報告。REIT投資口の所有とガバナンスを継続監視。",descEn:"New large holding; monitor REIT unitholder governance.",metaJa:"M&A Online｜11/10",metaEn:"M&A Online | Nov 10",url:"https://maonline.jp/kabuhoyu"},
