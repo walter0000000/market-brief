@@ -1,6 +1,7 @@
 window.MARKET_DATA={
-updatedAt:"2026-12-13 JST (Dec 11 cash close; ownership filings through Dec 11, originals unchecked)",
+updatedAt:"2026-12-14 JST (Dec 11 cash close; ownership filings through Dec 11, originals unchecked; Dec 14 calendar and TOB news added)",
 calendar:[
+{"time":"12/14 08:50","ja":"日銀短観公表予定（結果未発表）","en":"BOJ Tankan scheduled (results pending)","metaJa":"株探・JTG証券 12/13 17:30","metaEn":"Kabutan / JTG Dec 13 17:30","url":"https://www.jtg-sec.co.jp/sp/template/kbsbDetail.php?KbsbItemId=8aa3d19b8ac7189b71bf9b91c5f73519"},
 {"time":"12/11","ja":"12月11日の日経平均57,564.61円、大幅反落","en":"Dec 11 Nikkei drops to 57,564.61","metaJa":"二次情報｜株探12/11 15:32、フィスコ15:36","metaEn":"Secondary | Kabutan Dec 11 15:32; Fisco 15:36","url":"https://s.kabutan.jp/news/n202612110947/"},
 {"time":"12/10","ja":"12月10日の日経平均59,814.04円、反発","en":"Dec 10 Nikkei rebounds to 59,814.04","metaJa":"二次情報｜株探12月10日15:32、フィスコ15:34","metaEn":"Secondary | Kabutan Dec 10 15:32; Fisco 15:34","url":"https://s.kabutan.jp/news/n202612100886/"},
 {"time":"12/09","ja":"12月9日の日経平均59,354.99円、半導体株安で反落","en":"Dec 9 Nikkei falls to 59,354.99 as chip stocks weaken","metaJa":"二次情報｜株探12月9日15:32、フィスコ16:35","metaEn":"Secondary | Kabutan Dec 9 15:32; Fisco 16:35","url":"https://s.kabutan.jp/news/n202612090832/"},
@@ -133,6 +134,7 @@ earnings:[
 {titleJa:"JPX：決算発表予定日",titleEn:"JPX: earnings announcement calendar",descJa:"11月9日以降の予定は公式一覧で確認。未確認の個別決算を掲載しない。",descEn:"Check the official schedule for Nov 9 onward; no unverified company earnings are asserted.",metaJa:"一次情報｜JPX",metaEn:"Primary | JPX",url:"https://www.jpx.co.jp/listing/event-schedules/financial-announcement/"}
 ],
 governance:[
+{"titleJa":"カカクコム：TOB価格3,750円への取締役会賛同報道","titleEn":"Kakaku.com: board reportedly supports ¥3,750 tender offer","descJa":"12月11日付報道。応募推奨の有無、算定根拠、特別委員会の意見は原本未照合。","descEn":"Reported Dec 11. Original filing, tender recommendation, valuation and special committee opinion not independently checked.","metaJa":"二次情報｜Tokyo Brief 12/11","metaEn":"Secondary | Tokyo Brief Dec 11","url":"https://tokyobrief.com/jp/email/issue-2026-12-11"},
 {"titleJa":"AVI × ビジョン（9416）：5.13%→6.15%","titleEn":"AVI × Vision (9416): 5.13% to 6.15%","descJa":"1.02ポイント増加。書類番号 S100ZMO2。","descEn":"Up 1.02 percentage points. Filing S100ZMO2.","metaJa":"二次情報｜12/11提出・EDINET原本未照合","metaEn":"Secondary | 12/11 filing; original unchecked","url":"https://khuune.com/investors/asset-value-investors?tab=disclosures"},
 {"titleJa":"Oasis × メイテックグループHD：新規5.04%","titleEn":"Oasis × Meitec Group HD: initial 5.04%","descJa":"新規大量保有報告。書類番号 S100ZMJY。","descEn":"Initial large-shareholding report. Filing S100ZMJY.","metaJa":"二次情報｜12/10提出・EDINET原本未照合","metaEn":"Secondary | 12/10 filing; original unchecked","url":"https://activists-edinet.web.app/"},
 {"titleJa":"Oasis × カルビー：9.22%","titleEn":"Oasis × Calbee: 9.22%","descJa":"変更報告書（4）。書類番号 S100ZMMX。","descEn":"Amendment (4). Filing S100ZMMX.","metaJa":"二次情報｜12/10提出・EDINET原本未照合","metaEn":"Secondary | 12/10 filing; original unchecked","url":"https://activists-edinet.web.app/"},
