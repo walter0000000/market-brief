@@ -1,6 +1,7 @@
 window.MARKET_DATA={
-updatedAt:"2026-12-22 JST (Dec 21 market close; selected Dec 21 IR and activist disclosures, originals unchecked; Dec 15–17 market archive pending)",
+updatedAt:"2026-12-23 JST (Dec 22 market close; selected IR and activist disclosures through Dec 21, originals unchecked; Dec 15–17 market archive pending)",
 calendar:[
+{"time":"12/22","ja":"12月22日の日経平均61,013.60円、4日ぶり反落","en":"Dec 22 Nikkei falls to 61,013.60, ending three-session rally","metaJa":"日経平均公式・株探12/22 15:33","metaEn":"Nikkei Indexes and Kabutan, Dec 22","url":"https://s.kabutan.jp/news/n202612220987/"},
 {"time":"12/21","ja":"12月21日の日経平均61,438.76円、3日続伸","en":"Dec 21 Nikkei closes at 61,438.76, third straight gain","metaJa":"日経平均公式・岩井コスモ証券・株探12/21","metaEn":"Nikkei Indexes, IwaiCosmo and Kabutan, Dec 21","url":"https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261221&idx=nk225"},
 {"time":"12/18","ja":"12月18日の日経平均60,482.35円、6万円台回復","en":"Dec 18 Nikkei regains 60,000, closing at 60,482.35","metaJa":"日経平均公式・株探12/18 15:32・野村證券","metaEn":"Nikkei Indexes, Kabutan Dec 18 15:32, Nomura","url":"https://s.kabutan.jp/news/n202612180947/"},
 {"time":"12/18","ja":"日銀：政策金利1.5%程度へ","en":"BOJ targets policy rate around 1.5%","metaJa":"一次資料・日銀12/18","metaEn":"Primary BOJ release, Dec 18","url":"https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"},
@@ -34,6 +35,7 @@ calendar:[
 {time:"11/09",ja:"次営業日の決算・適時開示を確認",en:"Review next trading day's earnings and disclosures",metaJa:"JPX予定表・TDnetで随時確認",metaEn:"Check JPX schedule and TDnet",url:"https://www.jpx.co.jp/listing/event-schedules/financial-announcement/"}
 ],
 focus:[
+{"ja":"日経平均-425.16円（-0.69%）、TOPIX 3,921.51（+0.30%）。プライム上昇925、下落559、変わらず60（株探15:32）。半導体株の下落と市場全体の底堅さを区別する。","en":"Nikkei -425.16 (-0.69%); TOPIX 3,921.51 (+0.30%). Prime: 925 up, 559 down, 60 unchanged (Kabutan 15:32). Distinguish semiconductor weakness from broader market resilience."},
 {"ja":"日経平均+956.41円（+1.58%）、TOPIX 3,909.69（+1.70%）。プライム上昇1,101、下落398、変わらず51。売買代金約7.34兆円。幅広い銘柄が上昇。指数・業種・個社要因を区別する。","en":"Nikkei +956.41 (+1.58%); TOPIX 3,909.69 (+1.70%). Prime: 1,101 up, 398 down, 51 unchanged; turnover approx. JPY 7.34tn. Broad gains; distinguish benchmark, sector and issuer drivers."},
 {"ja":"日経平均+716.39円（+1.20%）、TOPIX 3,844.38（+0.74%）。プライム上昇967、下落523、変わらず55。アドバンテストの寄与297.73円。指数と個社要因を区別する。","en":"Nikkei +716.39 (+1.20%); TOPIX 3,844.38 (+0.74%). Prime: 967 up, 523 down, 55 unchanged. Advantest contributed 297.73 points; distinguish index and issuer drivers."},
 {"ja":"日経平均は1,118.95円高（+1.94%）、TOPIXは3,815.36（+0.96%）。プライム上昇1,326、下落192、変わらず33（16:20集計）。売買代金約6.50兆円。 半導体株を中心に反発したが、売買代金は低調。指数・業種・個社の需給を区別する。","en":"Nikkei gained 1,118.95 (+1.94%); TOPIX closed at 3,815.36 (+0.96%). Prime breadth: 1,326 up, 192 down, 33 unchanged (16:20 report). Turnover approx. ¥6.50tn. Chip stocks led the rebound, but turnover remained subdued. Separate benchmark, sector and issuer flows."},
