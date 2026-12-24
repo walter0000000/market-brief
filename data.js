@@ -1,11 +1,15 @@
 window.MARKET_DATA={
-updatedAt:"2026-12-24 JST (Dec 23 market close; Dec 22 REIT tender offer reported, originals unchecked; Dec 15–17 market archive pending)",
+updatedAt:"2026-12-25 JST (Dec 24 market close; Dec 22 REIT tender offer reported, originals unchecked; Dec 15–17 index closes backfilled)",
 calendar:[
+{"time":"12/24","ja":"12月24日の日経平均60,615.39円、3日ぶり反発","en":"Dec 24 Nikkei rebounds to 60,615.39","metaJa":"日経平均公式・JPX・野村證券12/24","metaEn":"Nikkei Indexes, JPX and Nomura, Dec 24","url":"https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261224&idx=nk225"},
 {"time":"12/23","ja":"12月23日の日経平均60,196.63円、大幅続落","en":"Dec 23 Nikkei falls 1.34% to 60,196.63","metaJa":"日経平均公式・JPX・株探12/23","metaEn":"Nikkei Indexes, JPX and Kabutan, Dec 23","url":"https://s.kabutan.jp/news/n202612230860/"},
 {"time":"12/22","ja":"12月22日の日経平均61,013.60円、4日ぶり反落","en":"Dec 22 Nikkei falls to 61,013.60, ending three-session rally","metaJa":"日経平均公式・株探12/22 15:33","metaEn":"Nikkei Indexes and Kabutan, Dec 22","url":"https://s.kabutan.jp/news/n202612220987/"},
 {"time":"12/21","ja":"12月21日の日経平均61,438.76円、3日続伸","en":"Dec 21 Nikkei closes at 61,438.76, third straight gain","metaJa":"日経平均公式・岩井コスモ証券・株探12/21","metaEn":"Nikkei Indexes, IwaiCosmo and Kabutan, Dec 21","url":"https://indexes.nikkei.co.jp/nkave/archives/summary?dt=20261221&idx=nk225"},
 {"time":"12/18","ja":"12月18日の日経平均60,482.35円、6万円台回復","en":"Dec 18 Nikkei regains 60,000, closing at 60,482.35","metaJa":"日経平均公式・株探12/18 15:32・野村證券","metaEn":"Nikkei Indexes, Kabutan Dec 18 15:32, Nomura","url":"https://s.kabutan.jp/news/n202612180947/"},
 {"time":"12/18","ja":"日銀：政策金利1.5%程度へ","en":"BOJ targets policy rate around 1.5%","metaJa":"一次資料・日銀12/18","metaEn":"Primary BOJ release, Dec 18","url":"https://www.boj.or.jp/mopo/mpmdeci/mpr_2026/k261218a.pdf"},
+{"time":"12/17","ja":"12/17 日経平均終値 59,765.96円","en":"12/17 Nikkei close 59,765.96","metaJa":"日経平均公式ヒストリカルデータ","metaEn":"Official Nikkei historical data","url":"https://indexes.nikkei.co.jp/nkave/archives/data?list=225"},
+{"time":"12/16","ja":"12/16 日経平均終値 58,033.11円","en":"12/16 Nikkei close 58,033.11","metaJa":"日経平均公式ヒストリカルデータ","metaEn":"Official Nikkei historical data","url":"https://indexes.nikkei.co.jp/nkave/archives/data?list=225"},
+{"time":"12/15","ja":"12/15 日経平均終値 58,198.21円","en":"12/15 Nikkei close 58,198.21","metaJa":"日経平均公式ヒストリカルデータ","metaEn":"Official Nikkei historical data","url":"https://indexes.nikkei.co.jp/nkave/archives/data?list=225"},
 {"time":"12/14","ja":"12月14日の日経平均58,683.56円、大幅反発","en":"Dec 14 Nikkei rebounds to 58,683.56","metaJa":"日経平均公式日次サマリー・株探12/14 16:20、16:59","metaEn":"Nikkei official daily summary; Kabutan Dec 14 16:20 and 16:59","url":"https://s.kabutan.jp/news/n202612140972/"},
 {"time":"12/14 08:50","ja":"日銀短観公表予定（結果未確認）","en":"BOJ Tankan scheduled (results not verified)","metaJa":"株探・JTG証券 12/13 17:30","metaEn":"Kabutan / JTG Dec 13 17:30","url":"https://www.jtg-sec.co.jp/sp/template/kbsbDetail.php?KbsbItemId=8aa3d19b8ac7189b71bf9b91c5f73519"},
 {"time":"12/11","ja":"12月11日の日経平均57,564.61円、大幅反落","en":"Dec 11 Nikkei drops to 57,564.61","metaJa":"二次情報｜株探12/11 15:32、フィスコ15:36","metaEn":"Secondary | Kabutan Dec 11 15:32; Fisco 15:36","url":"https://s.kabutan.jp/news/n202612110947/"},
@@ -36,6 +40,7 @@ calendar:[
 {time:"11/09",ja:"次営業日の決算・適時開示を確認",en:"Review next trading day's earnings and disclosures",metaJa:"JPX予定表・TDnetで随時確認",metaEn:"Check JPX schedule and TDnet",url:"https://www.jpx.co.jp/listing/event-schedules/financial-announcement/"}
 ],
 focus:[
+{"ja":"日経平均+418.76円（+0.70%）、TOPIX 3,925.33（+25.74、約+0.66%）。日経225構成銘柄は185上昇、38下落、2変わらず。AI・半導体株中心に反発。","en":"Nikkei +418.76 (+0.70%); TOPIX 3,925.33 (+25.74, about +0.66%). Among Nikkei 225 constituents, 185 rose, 38 fell and 2 were unchanged. AI and semiconductor shares led the rebound."},
 {"ja":"前日比816.97円安。プライム上昇706、下落764、変わらず72。売買代金約6.24兆円。半導体株の指数寄与と個社固有の需給を区別する。","en":"Down 816.97 points; Prime breadth: 706 up, 764 down, 72 unchanged; turnover about JPY 6.24tn. Distinguish chip-stock index contributions from issuer-specific flows."},
 {"ja":"日経平均-425.16円（-0.69%）、TOPIX 3,921.51（+0.30%）。プライム上昇925、下落559、変わらず60（株探15:32）。半導体株の下落と市場全体の底堅さを区別する。","en":"Nikkei -425.16 (-0.69%); TOPIX 3,921.51 (+0.30%). Prime: 925 up, 559 down, 60 unchanged (Kabutan 15:32). Distinguish semiconductor weakness from broader market resilience."},
 {"ja":"日経平均+956.41円（+1.58%）、TOPIX 3,909.69（+1.70%）。プライム上昇1,101、下落398、変わらず51。売買代金約7.34兆円。幅広い銘柄が上昇。指数・業種・個社要因を区別する。","en":"Nikkei +956.41 (+1.58%); TOPIX 3,909.69 (+1.70%). Prime: 1,101 up, 398 down, 51 unchanged; turnover approx. JPY 7.34tn. Broad gains; distinguish benchmark, sector and issuer drivers."},
